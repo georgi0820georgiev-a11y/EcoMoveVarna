@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="css/style.css">
+    <title>EcoMove Новини</title>
+    <style>
+        body{
+            font-family: 'Open Sans', sans-serif;
+            margin: 0px;
+            padding: 0px;
+            color: #333;
+        }
+        main{
+            text-align: center;
+        }
+        header{
+             background-color: #1e824c;
+             color: white;
+             text-align: center;
+             padding: 20px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0px;
+        }
+        nav ul li{
+            display: inline-block;
+            margin: 15px;
+        }
+        nav ul li a{
+            color: white;
+            padding: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav ul li a:hover{
+          background-color: #145a32;
+          border-radius: 5px;
+        }
+        .news{
+           display: grid;
+           grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+           gap: 25px;
+           margin-top: 30px;
+        }
+        .card{
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover{
+            transform: scale(1.03);
+            box-shadow: 0 6px 14px rgb(0, 0, 0, 0.15);
+        }
+        .content{
+            padding: 15px;
+            text-align: left;
+        }
+        .content h3{
+            color: #1e824c;
+            margin-top: 0;
+        }
+        .content p{
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .date{
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 10px;
+        }
+        footer{
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        .footer-links a{
+        color: #9acd32;
+        margin: 10px;
+        text-decoration: none;
+        transition: color 0.3s;
+        }
+        .footer-links a:hover{
+            color: #c6ff7f;
+        }
+        .popup{
+            display: none;
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            justify-content: center;
+            align-items: center;
+        }
+        .popup-content{
+            background: white;
+            border-radius: 12px;
+            max-width: 600px;
+            padding: 20px;
+            position: relative;
+            text-align: center;
+            animation: fadeIn 0.3s ease;
+        }
+        .popup-img{
+            width: 90%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        .close{
+            position: absolute;
+            top: 10px; right: 15px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #1e824c;
+            font-weight: bold;
+        }
+        .close:hover{
+            color: #145a32;
+        }
+        @keyframes fadeIn {
+            from{opacity: 0; transform: scale(0.95);}
+            to{opacity: 1; transform: scale(1);}
+        }
+    </style>
+</head>
+<body>
+    <header> 
+    <h1>EcoMove Варна</h1>
+    <p>Движи се зелено</p>
+    <nav>
+        <ul>
+            <li>
+                <a href="Index.html">Начало</a>
+                <a href="services.html">Дейности</a>
+                <a href="gallery.html">Галерия</a>
+                <a href="news.html">Новини</a>
+                <a href="contact.html">Контакти</a>
+                <a href="about.html">За нас</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h2>Новини и събития</h2>
+    <div class="news">
+        <div class="card">
+            <div class="content">
+                <div class="date">15 октомври 2025</div>
+                <h3>Еко фестивал „Движи се зелено“ събра стотици варненци</h3>
+                 <p>EcoMove Варна организира мащабен еко фестивал в Морската градина, посветен на устойчивата мобилност и опазването на околната среда. Участниците се включиха в демонстрации с електрически велосипеди и работилници по рециклиране.</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="content">
+                <div class="date">3 октомври 2025</div>
+                 <h3>Нов пункт за наем на електрически велосипеди</h3>
+                 <p>В центъра на Варна отвори врати нов пункт за наем на електрически велосипеди. Услугата предлага и месечни абонаменти за чести потребители. Целта е да се насърчи екологичният начин на придвижване в града.</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="content">
+                <div class="date">22 септември 2025</div>
+                 <h3>Безплатни обучения за ученици</h3>
+                 <p>EcoMove Варна стартира образователна кампания за училища във Варна. Децата научават основни правила за безопасно движение и поддръжка на велосипеди. Инициативата е напълно безплатна и ще продължи до края на годината.</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="content">
+                <div class="date">10 септември 2025</div>
+                <h3>Инициатива за устойчив транспорт</h3>
+                <p>Съвместно с Община Варна, EcoMove обяви нова програма за стимулиране на използването на обществения транспорт и споделени превозни средства. Кампанията цели намаляване на автомобилния трафик и въглеродните емисии.</p>
+            </div>
+        </div>
+    </div>
+<footer>
+     <p>© 2025 EcoMove Варна</p>
+     <div class="footer-links">
+        <a href="Index.html">Начало</a>
+        <a href="about.html">За нас</a>
+        <a href="contact.html">Контакти</a>
+        <a href="https://www.facebook.com/groups/2616981278627207/">facebook</a>
+        <a href="https://www.instagram.com/georgi0820georgiev/">instagram</a>
+    </div>
+</footer>
+<div id="newsPopup" class="popup">
+    <div class="popup-content">
+        <span class="close">&times;</span>
+        <img id="popupImage" src="" alt="Новина" class="popup-img">
+        <h3 id="popupTitle"></h3>
+        <p id="popupText"></p>
+    </div>
+</div>
+<script>
+    const popup = document.getElementById("newsPopup");
+    const popupTitle = document.getElementById("popupTitle");
+    const popupText = document.getElementById("popupText");
+    const popupImage = document.getElementById("popupImage");
+    const closeBtn = document.querySelector(".close");
+
+    const newData = [
+        {
+             title: "Еко фестивал „Движи се зелено“ събра стотици варненци",
+             text: "На 15 октомври 2025 г. EcoMove Варна организира грандиозен фестивал в Морската градина. Събитието включваше състезания с електрически велосипеди, демонстрации на екологични превозни средства и музикална програма на живо.",
+             image: "eco-event.png" 
+        },
+        {
+            title: "Нови пунктове за електрически колела",
+            text: "EcoMove и Община Варна стартираха кампания за популяризиране на електрическите колела с цел намаляването на въглеродните емисии и автомобилният трафик в града. Откриването ще се проведе в началото на октомври месец 2025г.",
+            image: "sustainable-transport.png"
+        },
+        {
+            title: "Безплатни обучения за ученици",
+            text: "Ученици от 10 варненски училища се включиха в програмата за безопасно колоездене, организирана от EcoMove Варна. Инициативата цели изграждане на култура на отговорно придвижване.",
+            image: "school-program.png"
+        },
+        {
+           title: "Инициатива за устойчив транспорт",
+           text: "EcoMove и Община Варна стартираха кампания за популяризиране на обществения транспорт и споделените превозни средства. Инициативата ще се проведе през есента на 2025 г.",
+           image: "city-transport.png"
+        }
+  ];
+
+  const cards = document.querySelectorAll(".card");
+  cards.forEach((card, index)=> {
+    card.addEventListener("click", () => {
+        popupTitle.textContent = newData[index].title;
+        popupText.textContent = newData[index].text;
+        popupImage.src = newData[index].image;
+        popup.style.display = "flex";
+    });
+  });
+
+  closeBtn.addEventListener("click", () => popup.style.display = "none");
+  window.addEventListener("click", (e) => {
+    if(e.target === popup)popup.style.display = "none";
+  });
+</script>
+</body>
+</html>

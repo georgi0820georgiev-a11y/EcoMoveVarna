@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoMove Варна | Контакти</title>
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f8fff4;
+        }
+
+        header {
+            background-color: #1e824c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 10px;
+        }
+
+        nav ul li a {
+            color: white;
+            padding: 6px 10px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        nav ul li a:hover {
+            background-color: #145a32;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1e824c;
+            text-align: center;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: 30px auto;
+            background-color: #f0fdf4;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #b6e0b3;
+        }
+
+        .contact-form label {
+            font-weight: bold;
+            color: #1e824c;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: #1e824c;
+            box-shadow: 0 0 5px rgba(30, 130, 76, 0.3);
+        }
+
+        .contact-form button {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background-color: #1e824c;
+            color: white;
+            font-size: 1rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .contact-form button:hover {
+            background-color: #145a32;
+        }
+
+        .success-message{
+            display: none;
+            text-align: center;
+            color:#1e824c;
+            background-color: #eaffea;
+            border: 1px solid #b6e0b3;
+            padding: 12px;
+            border-radius: 6px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+        iframe {
+            display: block;
+            margin: 30px auto;
+            width: 100%;
+            height: 400px;
+            border-radius: 10px;
+            border: 2px solid #1e824c;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        .footer-links a {
+            color: #9acd32;
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            color: #c6ff7f;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>EcoMove Варна</h1>
+        <p>Движи се зелено</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Начало</a></li>
+                <li><a href="services.html">Дейности</a></li>
+                <li><a href="gallery.html">Галерия</a></li>
+                <li><a href="news.html">Новини</a></li>
+                <li><a href="contact.html">Контакти</a></li>
+                <li><a href="about.html">За нас</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Свържи се с нас</h2>
+        <p>Искаш да участваш в нашите събития или да станеш партньор? Пиши ни чрез формата по-долу:</p>
+
+        <form id="contact-form" method="post" class="contact-form">
+            <label>Име:</label><br>
+            <input type="text" name="name" required>
+
+            <label>Имейл:</label>
+            <input type="email" name="email" required>
+
+            <label>Съобщение:</label>
+            <textarea name="message" rows="5" required></textarea><br>
+
+            <button type="submit">Изпрати</button>
+
+            <div id="successMessage" class="success-message">
+                 ✅ Благодарим! Вашето съобщение е изпратено успешно.
+            </div>
+        </form>
+
+        <h3>Адрес:</h3>
+        <p>бул. княз Борис 1, Варна</p>
+        <p>Имейл: info@ecomovevarna.bg</p>
+
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2908.0206137510577!2d27.921026075835155!3d43.20905697112665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a4540939dfa6d5%3A0x3d401ef3c09a59bf!2z0JjQutC-0L3QvtC80LjRh9C10YHQutC4INGD0L3QuNCy0LXRgNGB0LjRgtC10YIgLSDQktCw0YDQvdCw!5e0!3m2!1sbg!2sbg!4v1761058475797!5m2!1sbg!2sbg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </main>
+
+    <footer>
+        <p>© 2025 EcoMove Варна</p>
+        <div class="footer-links">
+            <a href="index.html">Начало</a>
+            <a href="about.html">За нас</a>
+            <a href="contact.html">Контакти</a>
+            <a href="https://www.facebook.com/groups/2616981278627207/">facebook</a>
+            <a href="https://www.instagram.com/georgi0820georgiev/">instagram</a>
+        </div>
+    </footer>
+    <script>
+    const form = document.getElementById('contact-form');
+    const successMessage = document.getElementById('successMessage');
+
+    form.addEventListener('submit', function(event) {
+        event.preventDefault();
+        successMessage.style.display = 'block';
+        form.reset();
+
+        setTimeout(() => {
+            successMessage.style.display = 'none';
+        }, 4000);
+    });
+</script>
+
+</body>
+</html>
